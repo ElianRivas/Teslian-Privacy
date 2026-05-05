@@ -1,6 +1,6 @@
 # Política de Privacidad de Teslian
 
-**Última actualización:** 3 de mayo de 2026
+**Última actualización:** 5 de mayo de 2026
 
 Esta política describe qué información trata la aplicación **Teslian** (en adelante, "la App"), publicada por **Lumiere Studios** (en adelante, "nosotros"), cómo se utiliza y con quién se comparte. Al instalar y utilizar la App aceptas esta política.
 
@@ -42,7 +42,7 @@ La App solicita estos permisos para cumplir su función:
 
 La App utiliza dos servicios de Google para mantener la calidad y la estabilidad:
 
-- **Firebase Crashlytics** — registra **informes de fallos** (stack traces, modelo de dispositivo, versión de Android, versión de la App) cuando la App se cierra inesperadamente. Sirve para detectar y corregir bugs.
+- **Firebase Crashlytics** — registra **informes de fallos** (stack traces, modelo de dispositivo, versión de Android, versión de la App). Esto incluye tanto cierres inesperados de la App como errores no fatales en operaciones críticas (por ejemplo, cuando un comando programado al vehículo no llega a ejecutarse o falla). Los informes técnicos pueden contener: nombre del comando, niveles de señal Bluetooth (RSSI), eventos de conexión y duración de la sesión. **No se incluye el VIN, la dirección Bluetooth, las claves criptográficas ni la ubicación del vehículo.** Sirve para detectar y corregir bugs y patrones de error.
 - **Firebase Analytics** — registra **eventos de uso agregados y anónimos** (por ejemplo, sesiones, eventos de pantalla, país, idioma, modelo de dispositivo).
 
 Estos servicios pueden recopilar identificadores propios de Google asociados a tu instalación (*Firebase Installation ID*, *Android Advertising ID* si está disponible). Google trata estos datos como responsable o corresponsable conforme a su propia política. Más información:
